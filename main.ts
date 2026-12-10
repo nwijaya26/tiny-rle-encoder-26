@@ -1,2 +1,2 @@
-f=require('fs'),f.writeFileSync(f.globSync('/input/*')[0].replace(/in/g,'out'),f.readFileSync(f.globSync('/input/*')[0],'utf8').replace(/\d+\n|(.)\1*/g,m=>+m?'':
-m.length+m[0]))
+import a from 'node:fs';
+a.writeFileSync(a.globSync('/input/*')[0].replace(/in/g,'out'),a.readFileSync(a.globSync('/input/*')[0],'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g,a => a.length + a[0]))
